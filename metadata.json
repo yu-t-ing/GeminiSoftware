@@ -1,0 +1,5 @@
+{
+  "name": "ClearView AI Watermark Remover",
+  "description": "An intelligent tool to remove watermarks, text, and unwanted objects from images using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
